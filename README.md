@@ -190,6 +190,8 @@ ScraperAPI is the obvious recommendation for most people switching from Scraping
 
 **ZenRows** is fast (6.7 seconds average, second only to Scrape.do) and achieves near-perfect success on most targets in benchmarks. Starts at $69/month, which is higher than Hobby-tier ScraperAPI. Amazon is its weak spot in recent tests, dropping to 74% success. Strong for JS-heavy sites and anything where response time matters.
 
+**Firecrawl** is a web data API for teams building AI agents. `/search` finds pages on the live web, `/scrape` turns a URL into clean Markdown or JSON, and `/interact` clicks and fills in forms on dynamic pages. For data that sits with a provider, like company filings or government records, [Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=scrapingant-alternatives-comparison&utm_medium=integration) lets agents call those providers with the same API key, at each tool's listed price in credits once it's enabled for your team. A basic scrape costs 1 credit per page, search costs 2 credits per 10 results, and paid plans start at $19/month, with a free plan that needs no credit card. Strong for AI agents that need web search, page content and provider data through one API.
+
 None of these are universally better than ScraperAPI — the right answer depends on your target sites, volume requirements, and how much engineering time you want to spend on infrastructure.
 
 ---
